@@ -50,6 +50,20 @@ To achieve this, the system uses shared [design tokens](https://m3.material.io/f
 | `sys.color.primary`  | `#FFF200`  | `#5200FF`  | `#E60000`  | `#0033FF`  |
 | `sys.font.primary`  | Balto  | Poly Sans  | Degular  | Druk  |
 
+The number and types of tokens changed over the system evolution but at the beginning, I started with a smaller set of tokens that covered almost all of the site. I also worked with engineering on the naming convention for tokens so everything would be consistent.
+
+<img-flex cols="3">
+	<img-card src="/img/overtone_design_system/color_tkns.jpg" alt="color token list">color token list</img-card>
+	<img-card src="/img/overtone_design_system/consumption_tkns.jpg" alt="consumption type token list">consumption type token list</img-card>
+	<img-card src="/img/overtone_design_system/discovery_tkns.jpg" alt="discovery token list">discovery token list</img-card>
+</img-flex>
+
+<img-flex cols="3">
+	<img-card src="/img/overtone_design_system/ref_tkns.jpg" alt="ref token list">ref, aka "reference", token list</img-card>
+	<img-card src="/img/overtone_design_system/sys_tkns.jpg" alt="sys token list">sys, aka "system", token list</img-card>
+	<img-card src="/img/overtone_design_system/comp_tkns.jpg" alt="comp token list">comp, aka "component", token list</img-card>
+</img-flex>
+
 ## Articles
 
 There are 2 main article templates and a shared set of article body components. The system used for articles is the most comprehensive and powerful part of the design system because articles are the primary entry point to the website. 
