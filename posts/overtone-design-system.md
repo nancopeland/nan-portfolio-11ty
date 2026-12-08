@@ -50,7 +50,7 @@ To achieve this, the system uses shared [design tokens](https://m3.material.io/f
 | `sys.color.primary`  | `#FFF200`  | `#5200FF`  | `#E60000`  | `#0033FF`  |
 | `sys.font.primary`  | Balto  | Poly Sans  | Degular  | Druk  |
 
-The number and types of tokens changed over the system evolution but at the beginning, I started with a smaller set of tokens that covered almost all of the site. I also worked with engineering on the naming convention for tokens so everything would be consistent.
+The number and types of tokens changed over the system evolution but at the beginning, I started with a smaller set of tokens that covered most of the site. I also worked with engineering on the naming convention for tokens so everything would be consistent.
 
 <img-flex cols="3">
 	<img-card src="/img/overtone_design_system/color_tkns.jpg" alt="color token list">color token list</img-card>
